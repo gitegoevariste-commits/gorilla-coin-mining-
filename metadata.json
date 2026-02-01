@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gorilla Coin (GCN)",
+  "description": "A Rwandan digital-mining and P2P reward platform featuring secure wallet management, 24-hour mining rewards, and a bilingual interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
